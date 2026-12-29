@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Symposium Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>TECHNOVA 2026</h1>
+        <h2>National Level Technical Symposium</h2>
+        <p>Register Now and Showcase Your Talent!</p>
+    </div>
+
+    <form id="registrationForm">
+
+        <h2>Student Registration Form</h2>
+
+        <label>Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label>Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label>Mobile Number</label>
+        <input type="tel" id="phone" pattern="[0-9]{10}"
+        placeholder="10 digit mobile number" required>
+
+        <label>College Name</label>
+        <input type="text" id="college" placeholder="Enter college name" required>
+
+        <label>Department</label>
+        <select id="department" required>
+            <option value="">Select Department</option>
+            <option>CSE</option>
+            <option>IT</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>Mechanical</option>
+            <option>Civil</option>
+            <option>AI & DS</option>
+        </select>
+
+        <label>Year of Study</label>
+        <select id="year" required>
+            <option value="">Select Year</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>4th Year</option>
+        </select>
+
+        <label>Select Event</label>
+        <select id="event" required>
+            <option value="">Choose an Event</option>
+            <option>Paper Presentation</option>
+            <option>Project Expo</option>
+            <option>Code Debugging</option>
+            <option>Technical Quiz</option>
+            <option>Web Designing</option>
+        </select>
+
+        <label>Participation Type</label>
+        <select id="participation" required>
+            <option value="">Select Type</option>
+            <option>Individual</option>
+            <option>Team</option>
+        </select>
+
+        <button type="submit" id="submitBtn">
+            Register Now
+        </button>
+
+        <p id="message"></p>
+
+    </form>
+
+    <footer>
+        <p>TECHNOVA 2026 | College Symposium</p>
+        <p>Learn • Innovate • Compete</p>
+    </footer>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
